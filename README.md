@@ -25,13 +25,13 @@ Both algorithms receive copies of the same input. Input sizes: 1,000, 10,000 and
 The included CSV and charts are newly generated example measurements, not historical measurements from the university lab. Results depend on hardware, Python version and implementation details; they are not a universal ranking of the algorithms.
 
 ### Random input
-![Random input](figures/random.png)
+![Random input](random.png)
 
 ### Sorted input
-![Sorted input](figures/sorted.png)
+![Sorted input](sorted.png)
 
 ### Partially sorted input
-![Partially sorted input](figures/partially_sorted.png)
+![Partially sorted input](partially_sorted.png)
 
 ## Files
 
