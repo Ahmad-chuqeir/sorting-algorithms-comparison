@@ -1,0 +1,19 @@
+input,n,algorithm,median_ms
+random,1000,HeapSort,1.421
+random,1000,PowerSort,1.615
+random,10000,HeapSort,20.579
+random,10000,PowerSort,21.926
+random,100000,HeapSort,287.946
+random,100000,PowerSort,285.44
+sorted,1000,HeapSort,1.489
+sorted,1000,PowerSort,0.07
+sorted,10000,HeapSort,21.807
+sorted,10000,PowerSort,0.734
+sorted,100000,HeapSort,291.218
+sorted,100000,PowerSort,8.511
+partially sorted,1000,HeapSort,1.466
+partially sorted,1000,PowerSort,0.452
+partially sorted,10000,HeapSort,21.372
+partially sorted,10000,PowerSort,8.4
+partially sorted,100000,HeapSort,297.7
+partially sorted,100000,PowerSort,132.302
